@@ -1,1 +1,1 @@
-# DSA0117_CPP_coursework
+This repository contains the assessments aimed at completing the course Object Oriented Programming with C++ (Course code: DSA0117). Done by Alan Philip (192511484), Department of Computer Science and Engineering.
